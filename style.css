@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+}
+
+#card_box {
+    display: grid;
+    place-items: center;
+}
+
+.card {
+    margin: .5rem;
+    padding: 2rem;
+    background-color: azure;
+}
